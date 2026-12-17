@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a14">
+
+  <title>Personal ID |HeyItsJun </title>
+  <meta name="description" content="One page for my social media profiles and contact information.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="background-effects">
+    <canvas id="particles"></canvas>
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+    <div class="orb orb-three"></div>
+    <div class="grid-glow"></div>
+    <div class="stars"></div>
+  </div>
+
+  <header class="navbar">
+    <a class="brand" href="#">
+      <span class="brand-icon"><i class="fa-solid fa-fingerprint"></i></span>
+      <span>PERSONAL<span class="brand-dot">.ID</span></span>
+    </a>
+
+    <span class="status">
+      <span class="status-dot"></span>
+      DIGITAL PROFILE
+    </span>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="eyebrow">
+        <span></span>
+        YOUR DIGITAL IDENTITY
+      </div>
+
+      <h1>
+        One identity.<br>
+        <span>All connections.</span>
+      </h1>
+
+      <p class="hero-description">
+        Welcome to my personal space. Find my social media accounts
+        and contact information in one place.
+      </p>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="profile-card">
+      <div class="profile-top">
+
+        <div class="profile-image-wrap">
+          <img src="assets/profile.jpg" alt="HeyItsJun Profile Picture" id="profileAvatar">
+          <span class="profile-online"></span>
+        </div>
+
+        <div class="profile-info">
+          <h2 id="profileName">HeyItsJun</h2>
+          <p id="profileBio">MASARAP ANG KAPE PAG MAY SUSI NG E-TRIKE</p>
+
+          <div class="profile-location">
+            <i class="fa-solid fa-location-dot"></i>
+            <span id="profileLocation">Malabon</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="profile-divider"></div>
+
+      <div class="profile-stats">
+        <div>
+          <strong>ONE</strong>
+          <span>PROFILE</span>
+        </div>
+        <div>
+          <strong>ALL</strong>
+          <span>CONNECTIONS</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>ACCESS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MUSIC -->
+    <section class="section">
+
+      <div class="section-heading">
+        <div></div>
+        <span class="section-icon"><i class="fa-solid fa-headphones"></i></span>
+      </div>
+
+      <div class="music-card" id="musicCard">
+        <div class="music-top">
+
+          <div class="music-art">
+            <img src="assets/always-cover.jpg" alt="Always album artwork">
+          </div>
+
+          <div class="music-details">
+            <strong id="songTitle">Always</strong>
+            <span id="songArtist">Daniel Caesar</span>
+          </div>
+
+          <div id="equalizer" class="equalizer" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="music-progress-wrap">
+          <input
+            type="range"
+            id="progressBar"
+            class="range"
+            min="0"
+            max="100"
+            value="0"
+            step="0.1"
+            aria-label="Music progress"
+          >
+
+          <div class="music-time">
+            <span id="currentTime">0:00</span>
+            <span id="duration">0:00</span>
+          </div>
+        </div>
+
+        <div class="music-bottom">
+          <div class="music-controls">
+
+            <button id="loopButton" class="icon-button" aria-label="Repeat song" title="Repeat">
+              <i class="fa-solid fa-repeat"></i>
+            </button>
+
+            <button id="previousButton" class="icon-button" aria-label="Back 10 seconds" title="Back 10s">
+              <i class="fa-solid fa-rotate-left"></i>
+            </button>
+
+            <button id="playButton" class="music-button" aria-label="Play music">
+              <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button id="nextButton" class="icon-button" aria-label="Forward 10 seconds" title="Forward 10s">
+              <i class="fa-solid fa-rotate-right"></i>
+            </button>
+
+          </div>
+
+          <div class="volume-controls">
+            <button id="muteButton" class="icon-button" aria-label="Mute music">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+
+            <input
+              type="range"
+              id="volumeControl"
+              class="range"
+              min="0"
+              max="1"
+              value="0.8"
+              step="0.01"
+              aria-label="Volume"
+            >
+          </div>
+        </div>
+      </div>
+
+      <audio id="audioPlayer" preload="metadata">
+        <source src="music/Daniel Caesar - Always (Official Audio).mp3" type="audio/mpeg">
+        <source src="music/always.mp3" type="audio/mpeg">
+      </audio>
+
+      <p class="music-note">Tap play to listen.</p>
+    </section>
+
+    <!-- SOCIAL MEDIA -->
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">FIND ME ONLINE</span>
+          <h2>Social Media</h2>
+        </div>
+
+        <span class="section-icon"><i class="fa-solid fa-share-nodes"></i></span>
+      </div>
+
+      <div class="social-grid">
+
+        <a class="social-card" data-brand="facebook" href="https://www.facebook.com/share/1A27J6NFfK/">
+          <span class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></span>
+          <span class="social-text">
+            <strong>Facebook</strong>
+            <small>Click Here!</small>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
+        </a>
+
+        <a class="social-card" data-brand="instagram" href="https://www.instagram.com/heyitsjunn?gwpx=bjgzZjVjMWlxNTR1">
+          <span class="social-icon instagram"><i class="fa-brands fa-instagram"></i></span>
+          <span class="social-text">
+            <strong>Instagram</strong>
+            <small>Click Here!</small>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
+        </a>
+
+        <a class="social-card" data-brand="tiktok" href="https://www.tiktok.com/@heyitsjun_23?_r=1&amp;_t=ZS-9C3eGsC26zu">
+          <span class="social-icon tiktok"><i class="fa-brands fa-tiktok"></i></span>
+          <span class="social-text">
+            <strong>TikTok</strong>
+            <small>Click Here!</small>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
+        </a>
+
+        <a class="social-card" data-brand="youtube" href="https://youtube.com/@enricolumanog?si=N8qMHh11Jn7eqTks">
+          <span class="social-icon youtube"><i class="fa-brands fa-youtube"></i></span>
+          <span class="social-text">
+            <strong>YouTube</strong>
+            <small>Click Here!</small>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
+        </a>
+
+        <a class="social-card" data-brand="threads" href="https://www.threads.com/@j.jejuju">
+          <span class="social-icon threads"><i class="fa-brands fa-threads"></i></span>
+          <span class="social-text">
+            <strong>Threads</strong>
+            <small>Click Here!</small>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">GET IN TOUCH</span>
+          <h2>Contact</h2>
+        </div>
+
+        <span class="section-icon"><i class="fa-regular fa-envelope"></i></span>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+
+        <div class="contact-details">
+          <span>Email address</span>
+          <strong id="emailAddress">heyitsjun23@gmail.com</strong>
+        </div>
+
+        <button id="copyEmailButton" class="copy-button" aria-label="Copy email">
+          <i class="fa-regular fa-copy"></i>
+        </button>
+      </div>
+
+      <div class="action-row">
+        <a id="emailButton" class="secondary-button" href="mailto:heyitsjun23@gmail.com">
+          <i class="fa-regular fa-paper-plane"></i>
+          Send email
+        </a>
+
+        <button id="saveContactButton" class="secondary-button">
+          <i class="fa-solid fa-address-book"></i>
+          Save contact
+        </button>
+
+        <button id="shareButton" class="secondary-button">
+          <i class="fa-solid fa-share-from-square"></i>
+          Share page
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

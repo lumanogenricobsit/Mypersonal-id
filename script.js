@@ -8,7 +8,7 @@ const PERSONAL_INFO = {
   name: "HeyItsJun",
   bio: "MASARAP ANG KAPE PAG MAY SUSI NG E-TRIKE",
   location: "Malabon",
-  email: "enricolumanog1970@gmail.com"
+  email: "heyitsjun23@gmail.com"
 };
 
 const SONG = {
